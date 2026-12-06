@@ -85,3 +85,4 @@ RouteCallable = (
     t.Callable[..., ResponseReturnValue]
     | t.Callable[..., t.Awaitable[ResponseReturnValue]]
 )
+# strata-proof: a made-up comment added by Strata's sandbox proof.
