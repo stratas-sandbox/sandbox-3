@@ -1,0 +1,7 @@
+{
+  "orchestration": {
+    "autoMerge": {
+      "enabled": true
+    }
+  }
+}
