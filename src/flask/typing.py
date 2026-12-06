@@ -1,4 +1,5 @@
 from __future__ import annotations
+# strata-proof: a made-up comment added by Strata's sandbox proof.
 
 import collections.abc as cabc
 import typing as t
