@@ -1,6 +1,7 @@
 from __future__ import annotations
 # strata-proof: a made-up comment added by Strata's sandbox proof.
 # strata-proof: a made-up comment added by Strata's sandbox proof.
+# strata-proof: a made-up comment added by Strata's sandbox proof.
 
 import importlib.util
 import os
